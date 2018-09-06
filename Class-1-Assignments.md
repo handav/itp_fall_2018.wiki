@@ -1,6 +1,5 @@
 # Assignment 1
 
-Please add your blog posts here in this format:
+Please add your blog posts here in this format, using the edit button above:
 
-Hannah Davis example blog 
-<http://www.hannahishere.com>
+Hannah Davis: <http://www.hannahishere.com>
