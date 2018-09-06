@@ -2,4 +2,5 @@
 
 Please add your blog posts here in this format:
 
-Hannah Davis blog <http://www.hannahishere.com>
+Hannah Davis example blog 
+<http://www.hannahishere.com>
