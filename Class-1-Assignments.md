@@ -9,3 +9,6 @@ Itay Niv: <http://blog.itayniv.com/category/generative-music/>
 Joohyun Park : <http://www.itp.parkjoohyun.com/generative-music-example/>
 
 Guillermo Montecinos: <https://github.com/guillemontecinos/itp_fall_2018_generative_music/blob/master/week_1/assignment.md>
+
+Sofía Suazo:
+<https://sofiaitp.wordpress.com/2018/09/12/generative-music-assignment-week-1/>
