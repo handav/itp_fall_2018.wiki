@@ -7,3 +7,5 @@ Hannah Davis: <http://www.hannahishere.com>
 Itay Niv: <http://blog.itayniv.com/category/generative-music/>
 
 Joohyun Park : <http://www.itp.parkjoohyun.com/generative-music-example/>
+
+Guillermo Montecinos: <https://github.com/guillemontecinos/itp_fall_2018_generative_music/blob/master/week_1/assignment.md>
