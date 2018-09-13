@@ -12,3 +12,5 @@ Guillermo Montecinos: <https://github.com/guillemontecinos/itp_fall_2018_generat
 
 Sofía Suazo:
 <https://sofiaitp.wordpress.com/2018/09/12/generative-music-assignment-week-1/>
+
+Ayal Rosenberg : <http://www.ayalrosenberg.com/2018/09/13/assignment-1/>
