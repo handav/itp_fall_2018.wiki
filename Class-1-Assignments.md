@@ -30,3 +30,5 @@ Youjin Chung: [Anis Haron - Audio Palimpses(2010)](https://youjin-chung-pgjj.squ
 Xinyi Guan: https://github.com/x2guan/Generative-Music/blob/week-1/README.md
 
 MH: http://blog.mhrahmani.com/genmusic/
+
+Sukanya: http://picnic.playdo.io/generative-music-example/
