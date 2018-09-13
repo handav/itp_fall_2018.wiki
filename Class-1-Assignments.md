@@ -34,3 +34,5 @@ MH: http://blog.mhrahmani.com/genmusic/
 Sukanya: http://picnic.playdo.io/generative-music-example/
 
 Max: https://wp.nyu.edu/maxhorwich/2018/09/13/generative-music-1/
+
+Chengze Zuo: https://github.com/mau5Kol/Generative-Music---ITPFall2018/blob/master/Assignment1
