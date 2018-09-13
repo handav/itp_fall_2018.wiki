@@ -36,3 +36,5 @@ Max: https://wp.nyu.edu/maxhorwich/2018/09/13/generative-music-1/
 Chengze Zuo: https://github.com/mau5Kol/Generative-Music---ITPFall2018/blob/master/Assignment1
 
 luming hao: https://luminghao.com/2018-09-13-genmusic/
+
+Xiran : https://xiranisabearblog.wordpress.com/2018/09/12/week-1-generative-music-project/
