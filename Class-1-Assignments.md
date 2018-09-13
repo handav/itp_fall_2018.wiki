@@ -2,8 +2,6 @@
 
 Please add your blog posts here in this format, using the edit button above:
 
-Hannah Davis: <http://www.hannahishere.com>
-
 Itay Niv: <http://blog.itayniv.com/category/generative-music/>
 
 Joohyun Park : <http://www.itp.parkjoohyun.com/generative-music-example/>
