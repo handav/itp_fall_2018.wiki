@@ -20,3 +20,5 @@ Nicolas Sanin : http://www.nicosanin.co/category/generative-music/
 Dongphil Yoo : <http://www.dongphilyoo.com/blog/itp/generarive-music-generative-music-project-research/>
 
 Mohammad Hafiyyandi : <https://www.hafiyyandi.com/blog/tag/Generative%20Music/>
+
+Jiwon Shin: <https://js6450.github.io/GenerativeMusic/weekly/1.html>
