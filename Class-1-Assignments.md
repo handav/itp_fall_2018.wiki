@@ -23,4 +23,4 @@ Mohammad Hafiyyandi : <https://www.hafiyyandi.com/blog/tag/Generative%20Music/>
 
 Jiwon Shin: <https://js6450.github.io/GenerativeMusic/weekly/1.html>
 
-Youjin Chung: [Anis Haron - Audio Palimpses](https://youjin-chung-pgjj.squarespace.com/config/pages/5a7dcf0c9140b7f3f862bf9e)
+Youjin Chung: [Anis Haron - Audio Palimpses(2010)](https://youjin-chung-pgjj.squarespace.com/config/pages/5a7dcf0c9140b7f3f862bf9e)
