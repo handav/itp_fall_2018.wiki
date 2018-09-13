@@ -1,1 +1,0 @@
-Xiran Yang: https://xiranisabearblog.wordpress.com/2018/09/12/week-1-generative-music-project/
