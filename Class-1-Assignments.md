@@ -15,6 +15,8 @@ Sofía Suazo:
 
 Ayal Rosenberg : <http://www.ayalrosenberg.com/2018/09/13/assignment-1/>
 
+Jesse Simpson : https://jessesimpson.tumblr.com/tagged/generativemusic
+
 Nicolas Sanin : http://www.nicosanin.co/category/generative-music/
 
 Dongphil Yoo : <http://www.dongphilyoo.com/blog/itp/generarive-music-generative-music-project-research/>
