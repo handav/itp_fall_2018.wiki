@@ -14,3 +14,5 @@ Sofía Suazo:
 <https://sofiaitp.wordpress.com/2018/09/12/generative-music-assignment-week-1/>
 
 Ayal Rosenberg : <http://www.ayalrosenberg.com/2018/09/13/assignment-1/>
+
+Nicolas Sanin : http://www.nicosanin.co/category/generative-music/
