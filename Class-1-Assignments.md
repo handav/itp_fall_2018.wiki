@@ -26,3 +26,5 @@ Jiwon Shin: <https://js6450.github.io/GenerativeMusic/weekly/1.html>
 Youjin Chung: [Anis Haron - Audio Palimpses(2010)](https://youjin-chung-pgjj.squarespace.com/config/pages/5a7dcf0c9140b7f3f862bf9e)
 
 Xinyi Guan: https://github.com/x2guan/Generative-Music/blob/week-1/README.md
+
+MH: http://blog.mhrahmani.com/genmusic/
