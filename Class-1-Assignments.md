@@ -32,3 +32,5 @@ Xinyi Guan: https://github.com/x2guan/Generative-Music/blob/week-1/README.md
 MH: http://blog.mhrahmani.com/genmusic/
 
 Sukanya: http://picnic.playdo.io/generative-music-example/
+
+Max: https://wp.nyu.edu/maxhorwich/2018/09/13/generative-music-1/
