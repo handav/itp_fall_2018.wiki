@@ -25,3 +25,5 @@ Max: https://wp.nyu.edu/maxhorwich/2018/10/04/generative-music-drunken-mess/
 Sukanya: http://picnic.playdo.io/st/
 
 MH: https://blog.mhrahmani.com/genmusic/genmusic-week2/
+
+Joohyun: http://www.itp.parkjoohyun.com/exoplanet/
