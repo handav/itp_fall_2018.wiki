@@ -23,3 +23,5 @@ Guillermo: [Nicolasa](https://github.com/guillemontecinos/itp_fall_2018_generati
 Max: https://wp.nyu.edu/maxhorwich/2018/10/04/generative-music-drunken-mess/
 
 Sukanya: http://picnic.playdo.io/st/
+
+MH: https://blog.mhrahmani.com/genmusic/genmusic-week2/
