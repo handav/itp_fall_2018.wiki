@@ -19,3 +19,5 @@ Itay : https://generativemusic.herokuapp.com/
 Ayal : http://www.ayalrosenberg.com/2018/10/04/oscillators-of-the-world-unite/
 
 Guillermo: [Nicolasa](https://github.com/guillemontecinos/itp_fall_2018_generative_music/blob/master/week_4/performance/documentation.md)
+
+Max: https://wp.nyu.edu/maxhorwich/2018/10/04/generative-music-drunken-mess/
