@@ -16,5 +16,4 @@ Nico : http://www.nicosanin.co/category/generative-music/
 
 Itay : https://generativemusic.herokuapp.com/
 
-Joohyun : http://www.itp.parkjoohyun.com/exoplanet/
-
+Ayal : http://www.ayalrosenberg.com/2018/10/04/oscillators-of-the-world-unite/
