@@ -30,4 +30,4 @@ Joohyun: http://www.itp.parkjoohyun.com/exoplanet/
 
 Dongphil: https://youtu.be/sY9RTSXki8E
 
-Youjin: Tweequency[https://github.com/elqtfy/tweequency]
+Youjin: Tweequency(https://github.com/elqtfy/tweequency)
