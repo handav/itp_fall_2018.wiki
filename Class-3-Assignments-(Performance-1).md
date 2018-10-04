@@ -9,3 +9,5 @@ Xinyi Guan: Timbre of Cantor Set: https://codepen.io/x2guan/pen/PyNrKz
 Xiran Yang : http://xy582.itp.io:8080/index.html
 
 Sofía: https://github.com/sofialuisa/GENERATIVE-MUSIC/tree/master/first_performance
+
+luming : [https://luminghao.com/2018-10-04-draftmarkov01/](https://luminghao.com/2018-10-04-draftmarkov01/)
