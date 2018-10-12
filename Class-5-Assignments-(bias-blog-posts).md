@@ -1,0 +1,1 @@
+Please post your blog posts about bias here.
