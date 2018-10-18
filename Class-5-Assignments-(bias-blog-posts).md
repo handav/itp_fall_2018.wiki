@@ -15,3 +15,5 @@ Nicolas: http://www.nicosanin.co/category/generative-music/
 Jiwon: [Bias in Facial Recognition](https://js6450.github.io/GenerativeMusic/weekly/6.html)
 
 Guillermo - [Bias in ML](https://github.com/guillemontecinos/itp_fall_2018_generative_music/blob/master/week_5/assignment.md)
+
+luming - [2018-10-18-mlbias](https://luminghao.com/2018-10-18-mlbias/)
