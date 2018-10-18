@@ -25,3 +25,5 @@ Youjin: [Implicit Bias Test](https://www.youjin.fyi/blog-1/2018/3/1/rest-of-you-
 Dongphil: [Bias in Machine Learning](https://github.com/dongphilyoo/GenerativeMusic/blob/master/blog/week5.md)
 
 Joohyun: [Bias in ML](http://www.itp.parkjoohyun.com/machine-learning-and-human-bias/)
+
+Max: https://wp.nyu.edu/maxhorwich/2018/10/18/generative-music-bias-in-machine-learning/
