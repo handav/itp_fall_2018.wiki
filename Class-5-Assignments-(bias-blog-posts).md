@@ -19,3 +19,5 @@ Guillermo - [Bias in ML](https://github.com/guillemontecinos/itp_fall_2018_gener
 luming - [2018-10-18-mlbias](https://luminghao.com/2018-10-18-mlbias/)
 
 sukanya http://picnic.playdo.io/machine-bias/
+
+Youjin: [Implicit Bias Test](https://www.youjin.fyi/blog-1/2018/3/1/rest-of-you-talking-to-the-rest-of-you-us-implicit-association-test)
