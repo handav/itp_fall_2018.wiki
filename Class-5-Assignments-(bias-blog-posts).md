@@ -27,3 +27,5 @@ Dongphil: [Bias in Machine Learning](https://github.com/dongphilyoo/GenerativeMu
 Joohyun: [Bias in ML](http://www.itp.parkjoohyun.com/machine-learning-and-human-bias/)
 
 Max: https://wp.nyu.edu/maxhorwich/2018/10/18/generative-music-bias-in-machine-learning/
+
+Itay: [Bias in Quick! Draw](http://blog.itayniv.com/machine-learning-bias-in-googles-quick-draw/)
