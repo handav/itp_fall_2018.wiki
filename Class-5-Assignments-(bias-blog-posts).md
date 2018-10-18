@@ -11,3 +11,5 @@ Hafi: https://www.hafiyyandi.com/single-post/2018/10/18/Generative-Music-Bias-in
 Xiran: https://xiranisabearblog.wordpress.com/2018/10/18/week-5-bias-in-ai/
 
 Nicolas: http://www.nicosanin.co/category/generative-music/
+
+Jiwon: [Bias in Facial Recognition](https://js6450.github.io/GenerativeMusic/weekly/6.html)
