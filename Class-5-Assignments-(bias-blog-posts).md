@@ -9,3 +9,5 @@ Xinyi: https://github.com/x2guan/Generative-Music/blob/master/Week%206
 Hafi: https://www.hafiyyandi.com/single-post/2018/10/18/Generative-Music-Bias-in-Machine-Learning
 
 Xiran: https://xiranisabearblog.wordpress.com/2018/10/18/week-5-bias-in-ai/
+
+Nicolas: http://www.nicosanin.co/category/generative-music/
