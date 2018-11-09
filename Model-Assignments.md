@@ -15,7 +15,7 @@ https://dmitryulyanov.github.io/audio-texture-synthesis-and-style-transfer/
 **SampleRNN**:\
 https://github.com/soroushmehr/sampleRNN_ICLR2017
 
-**Tacotron**:\
+**Tacotron, Speech Synthesis**:\
 https://google.github.io/tacotron/
 
 
