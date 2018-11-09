@@ -15,6 +15,7 @@
 
 
 ### **MAGENTA MODELS:**
+https://github.com/tensorflow/magenta/tree/master/magenta/models
 
 **Drums RNN**: Applies language modeling to drum track generation using an LSTM.
 
