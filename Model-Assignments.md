@@ -1,4 +1,4 @@
-## **EARLY MODELS, NON-MAGENTA MODELS:**
+### **EARLY MODELS, NON-MAGENTA MODELS:**
 
 **Feynman Liang, BachBo**t: http://bachbot.com
 
@@ -12,9 +12,9 @@
 
 **Tacotron**: https://google.github.io/tacotron/
 
-***
 
-## **MAGENTA MODELS:**
+
+### **MAGENTA MODELS:**
 
 **Drums RNN**: Applies language modeling to drum track generation using an LSTM.
 
@@ -39,5 +39,3 @@
 **RL Tuner**: Takes an LSTM that has been trained to predict the next note in a monophonic melody and enhances it using reinforcement learning (RL). 
 
 **Sketch RNN**: A recurrent neural network model for generating sketches. **non-music**
-
-***
