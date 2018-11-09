@@ -1,6 +1,6 @@
 ### **EARLY MODELS, NON-MAGENTA MODELS:**
 
-**Feynman Liang, BachBot**:
+**Feynman Liang, BachBot**:\
 http://bachbot.com
 
 **FolkRNN**:
