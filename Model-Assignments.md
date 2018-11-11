@@ -33,6 +33,7 @@ A "Multistyle Pastiche Generator" that generates artistics representations of ph
 **Improv RNN**:\
 Generates melodies a la Melody RNN, but conditions the melodies on an underlying chord progression.
 
+**Assigned: Itay**\
 **Melody RNN**:\
 Applies language modeling to melody generation using an LSTM.
 
@@ -46,6 +47,7 @@ _"Neural Audio Synthesis" as described in NSynth: Neural Audio Synthesis with Wa
 **Onsets and Frames**:\
 Automatic piano music transcription model as described in Onsets and Frames: Dual-Objective Piano Transcription
 
+**Assigned: Itay**\
 **Performance RNN**:\
 Applies language modeling to polyphonic music using a combination of note on/off, timeshift, and velocity change events.
 
