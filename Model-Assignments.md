@@ -56,5 +56,6 @@ Applies language modeling to polyphonic music generation using an LSTM. Based on
 **RL Tuner**:\
 Takes an LSTM that has been trained to predict the next note in a monophonic melody and enhances it using reinforcement learning (RL). 
 
-**Sketch RNN**:\
-A recurrent neural network model for generating sketches. **non-music**
+**MH**
+_Sketch RNN:\_
+_A recurrent neural network model for generating sketches. **non-music**_
