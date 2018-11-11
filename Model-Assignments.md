@@ -23,8 +23,9 @@ https://google.github.io/tacotron/
 ### **MAGENTA MODELS:**
 https://github.com/tensorflow/magenta/tree/master/magenta/models
 
-**Drums RNN**:\
-Applies language modeling to drum track generation using an LSTM.
+**Assigned: Sukanya**\
+_**Drums RNN**:_\
+_Applies language modeling to drum track generation using an LSTM._
 
 **Image Stylization**:\
 A "Multistyle Pastiche Generator" that generates artistics representations of photographs. **non-music**
