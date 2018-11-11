@@ -58,7 +58,7 @@ _Applies language modeling to polyphonic music generation using an LSTM combined
 **Polyphony RNN**:\
 Applies language modeling to polyphonic music generation using an LSTM. Based on the BachBot architecture described in Automatic Stylistic Composition of Bach Choralies with Deep LSTM.
 
-**RL Tuner**:\
+*** Assigned to Nicolas**  **RL Tuner**:\
 Takes an LSTM that has been trained to predict the next note in a monophonic melody and enhances it using reinforcement learning (RL). 
 
 **Assigned: MH**\
