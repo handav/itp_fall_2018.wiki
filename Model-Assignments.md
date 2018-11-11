@@ -39,8 +39,9 @@ Applies language modeling to melody generation using an LSTM.
 **Music VAE**:\
 A hierarchical recurrent variational autoencoder for music.
 
-**NSynth**:\
-"Neural Audio Synthesis" as described in NSynth: Neural Audio Synthesis with WaveNet Autoencoders.
+**Assigned: Joohyun**\
+_**NSynth**:\_
+_"Neural Audio Synthesis" as described in NSynth: Neural Audio Synthesis with WaveNet Autoencoders._
 
 **Onsets and Frames**:\
 Automatic piano music transcription model as described in Onsets and Frames: Dual-Objective Piano Transcription
