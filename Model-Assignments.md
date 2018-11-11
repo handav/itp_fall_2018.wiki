@@ -33,7 +33,6 @@ A "Multistyle Pastiche Generator" that generates artistics representations of ph
 **Improv RNN**:\
 Generates melodies a la Melody RNN, but conditions the melodies on an underlying chord progression.
 
-**Assigned: Itay**\
 **Melody RNN**:\
 Applies language modeling to melody generation using an LSTM.
 
