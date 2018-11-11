@@ -27,8 +27,9 @@ https://github.com/tensorflow/magenta/tree/master/magenta/models
 _**Drums RNN**:_\
 _Applies language modeling to drum track generation using an LSTM._
 
-**Image Stylization**:\
-A "Multistyle Pastiche Generator" that generates artistics representations of photographs. **non-music**
+**Assigned: Sofia**\
+_**Image Stylization**:_\
+_A "Multistyle Pastiche Generator" that generates artistics representations of photographs. **non-music**_
 
 **Improv RNN**:\
 Generates melodies a la Melody RNN, but conditions the melodies on an underlying chord progression.
