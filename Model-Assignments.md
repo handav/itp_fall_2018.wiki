@@ -47,11 +47,12 @@ _"Neural Audio Synthesis" as described in NSynth: Neural Audio Synthesis with Wa
 Automatic piano music transcription model as described in Onsets and Frames: Dual-Objective Piano Transcription
 
 **Assigned: Itay**\
-**Performance RNN**:\
-Applies language modeling to polyphonic music using a combination of note on/off, timeshift, and velocity change events.
+_**Performance RNN**:\_
+_Applies language modeling to polyphonic music using a combination of note on/off, timeshift, and velocity change events._
 
-**Pianoroll RNN-NADE**:\
-Applies language modeling to polyphonic music generation using an LSTM combined with a NADE, an architecture called an RNN-NADE. Based on the architecture described in Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription.
+**Assigned: Xinyi**\
+_**Pianoroll RNN-NADE**:\_
+_Applies language modeling to polyphonic music generation using an LSTM combined with a NADE, an architecture called an RNN-NADE. Based on the architecture described in Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription._
 
 **Polyphony RNN**:\
 Applies language modeling to polyphonic music generation using an LSTM. Based on the BachBot architecture described in Automatic Stylistic Composition of Bach Choralies with Deep LSTM.
