@@ -11,3 +11,5 @@ http://www.nicosanin.co/category/generative-music/
 Jiwon: [LSTM Generated Music](https://js6450.github.io/GenerativeMusic/weekly/9.html)
 
 Max: [dots](https://wp.nyu.edu/maxhorwich/2018/11/12/generative-music-phasing-music-connnect-the-dots/)
+
+xiran:https://xiranisabearblog.wordpress.com/2018/11/12/week-7-generative-music_performance-two/
