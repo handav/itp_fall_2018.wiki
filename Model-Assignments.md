@@ -12,16 +12,9 @@ https://folkrnn.org/, https://github.com/IraKorshunova/folk-rnn
 _**Wavenet (DeepMind version)**:_\
 _https://deepmind.com/blog/wavenet-generative-model-raw-audio/_
 
-**Audio texture synthesis and style transfer**:\
-https://dmitryulyanov.github.io/audio-texture-synthesis-and-style-transfer/
-
 **Assigned: Ayal**\
 **SampleRNN**:\
 https://github.com/soroushmehr/sampleRNN_ICLR2017
-
-**Tacotron, Speech Synthesis**:\
-https://google.github.io/tacotron/
-
 
 
 ### **MAGENTA MODELS:**
