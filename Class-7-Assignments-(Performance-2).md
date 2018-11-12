@@ -4,4 +4,4 @@ Hafi: https://www.hafiyyandi.com/single-post/2018/11/11/Generative-Music-Duet-wi
 
 Xinyi: https://xinyimusic.wordpress.com/home/
 
-Joohyun: http://www.itp.parkjoohyun.com/hackers/
+Joohyun: [Hackers](http://www.itp.parkjoohyun.com/hackers/)
