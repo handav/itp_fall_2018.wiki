@@ -6,6 +6,7 @@ http://bachbot.com
 **FolkRNN**:\
 https://folkrnn.org/, https://github.com/IraKorshunova/folk-rnn
 
+**Assigned: Luming**\
 **Wavenet (DeepMind version)**:\
 https://deepmind.com/blog/wavenet-generative-model-raw-audio/
 
