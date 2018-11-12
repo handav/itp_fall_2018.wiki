@@ -18,4 +18,4 @@ sukanya http://experiments.playdo.io/free-trial-offer/
 
 luming https://luminghao.com/2018-11-12-tsnegoldberg/
 
-Itay and Ayal[http://www.ayalrosenberg.com/wp-admin/post.php?post=813&action=edit]
+(Itay and Ayal)[http://www.ayalrosenberg.com/wp-admin/post.php?post=813&action=edit]
