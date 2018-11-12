@@ -1,2 +1,3 @@
 Please add links to your blog posts describing your music projects here.
 
+Hafi: https://www.hafiyyandi.com/single-post/2018/11/11/Generative-Music-Duet-with-Generative-Model-POC-Performance-2
