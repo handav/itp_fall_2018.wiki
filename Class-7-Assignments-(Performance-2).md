@@ -5,3 +5,5 @@ Hafi: https://www.hafiyyandi.com/single-post/2018/11/11/Generative-Music-Duet-wi
 Xinyi: https://xinyimusic.wordpress.com/home/
 
 Joohyun: [Hackers](http://www.itp.parkjoohyun.com/hackers/)
+
+http://www.nicosanin.co/category/generative-music/
