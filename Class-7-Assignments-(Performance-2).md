@@ -25,3 +25,5 @@ Sofía and Guillermo: [Yeah I feelings](https://github.com/guillemontecinos/itp_
 Dongphil: [FaceOSC Wekinator](https://github.com/dongphilyoo/GenerativeMusic/blob/master/blog/week7.md)
 
 MH : [coming soon](https://blog.mhrahmani.com/genmusic/genmusic-week6/)
+
+Youjin Chung : [Less Biased Demographic](https://lessbiaseddemographic.glitch.me/)
