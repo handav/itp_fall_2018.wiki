@@ -17,3 +17,5 @@ xiran:https://xiranisabearblog.wordpress.com/2018/11/12/week-7-generative-music_
 sukanya http://experiments.playdo.io/free-trial-offer/
 
 luming https://luminghao.com/2018-11-12-tsnegoldberg/
+
+Itay and Ayal [http://www.ayalrosenberg.com/wp-admin/post.php?post=813&action=edit]
