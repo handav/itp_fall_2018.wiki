@@ -7,3 +7,5 @@ Xinyi: https://xinyimusic.wordpress.com/home/
 Joohyun: [Hackers](http://www.itp.parkjoohyun.com/hackers/)
 
 http://www.nicosanin.co/category/generative-music/
+
+Jiwon: [LSTM Generated Music](https://js6450.github.io/GenerativeMusic/weekly/9.html)
