@@ -15,3 +15,5 @@ Max: [dots](https://wp.nyu.edu/maxhorwich/2018/11/12/generative-music-phasing-mu
 xiran:https://xiranisabearblog.wordpress.com/2018/11/12/week-7-generative-music_performance-two/
 
 sukanya http://experiments.playdo.io/free-trial-offer/
+
+luming https://luminghao.com/2018-11-12-tsnegoldberg/
