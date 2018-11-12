@@ -7,7 +7,7 @@ http://bachbot.com
 https://folkrnn.org/, https://github.com/IraKorshunova/folk-rnn
 
 **Assigned: Luming**\
-_**Wavenet (DeepMind version)**:\_
+_**Wavenet (DeepMind version)**:_\
 _https://deepmind.com/blog/wavenet-generative-model-raw-audio/_
 
 **Audio texture synthesis and style transfer**:\
