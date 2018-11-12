@@ -19,3 +19,5 @@ sukanya http://experiments.playdo.io/free-trial-offer/
 luming https://luminghao.com/2018-11-12-tsnegoldberg/
 
 Itay and Ayal: http://www.ayalrosenberg.com/wp-admin/post.php?post=813&action=edit
+
+Sofía and Guillermo: [Yeah I feelings](https://github.com/guillemontecinos/itp_fall_2018_generative_music/blob/master/week_6/documentation/documentation.md)
