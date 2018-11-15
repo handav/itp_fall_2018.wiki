@@ -5,3 +5,5 @@ i.e. [Hannah's blog post, ModelRNN, February 2016](https://github.com/handav/itp
 [luming - wavenet-summary (deepmind version)](https://gist.github.com/lh00000000/a892c81267dab33d57a09af0878fd20f)
 
 Hafi, BachBot, August 2016: https://www.hafiyyandi.com/single-post/2018/11/15/Generative-Music-BachBot
+
+Xiran, Improv RNN, magenta model, 2016 :https://xiranisabearblog.wordpress.com/2018/11/15/week-8-models-presentation/
