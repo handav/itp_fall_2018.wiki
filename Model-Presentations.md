@@ -11,3 +11,5 @@ Xiran, Improv RNN, magenta model, 2016 :https://xiranisabearblog.wordpress.com/2
 Xinyi, Pianoroll RNN-NADE: https://xinyimusic.wordpress.com/2018/11/15/pianoroll-rnn-nade/
 
 Guillermo, [Polyphonic RNN](https://docs.google.com/presentation/d/13x_YBdy-gPxErD_7aIk2_k2Wq0oWil6Sy3DuK5eo7yQ/edit#slide=id.g480962fbb8_0_18)
+
+Ayal
