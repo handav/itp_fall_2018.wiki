@@ -12,4 +12,4 @@ Xinyi, Pianoroll RNN-NADE: https://xinyimusic.wordpress.com/2018/11/15/pianoroll
 
 Guillermo, [Polyphonic RNN](https://docs.google.com/presentation/d/13x_YBdy-gPxErD_7aIk2_k2Wq0oWil6Sy3DuK5eo7yQ/edit#slide=id.g480962fbb8_0_18)
 
-Ayal
+[Ayal SampleRNN](https://docs.google.com/presentation/d/1BElp3VMVItWTGPfGVYzFE7Q9D3usJ54d0R0tXAGSj6U/edit#slide=id.g47fde966db_0_14)
