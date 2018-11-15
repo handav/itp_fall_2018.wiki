@@ -35,6 +35,7 @@ Generates melodies a la Melody RNN, but conditions the melodies on an underlying
 **Assigned: Youjin**\
 **Melody RNN**:\
 Applies language modeling to melody generation using an LSTM.
+[Blog Post](https://www.youjin.fyi/blog-1/2018/11/15/generative-music-melody-rnn)
 
 **Assigned: Jiwon**\
 **Music VAE**:\
