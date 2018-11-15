@@ -7,3 +7,5 @@ i.e. [Hannah's blog post, ModelRNN, February 2016](https://github.com/handav/itp
 Hafi, BachBot, August 2016: https://www.hafiyyandi.com/single-post/2018/11/15/Generative-Music-BachBot
 
 Xiran, Improv RNN, magenta model, 2016 :https://xiranisabearblog.wordpress.com/2018/11/15/week-8-models-presentation/
+
+Xinyi, Pianoroll RNN-NADE: xinyimusic.wordpress.com/2018/11/15/pianoroll-rnn-nade/
