@@ -19,3 +19,5 @@ Dongphil [Onset and Frames](https://github.com/dongphilyoo/GenerativeMusic/blob/
 [Joohyun - NSynth](http://www.itp.parkjoohyun.com/category/fall-2018/generative-music/) , April 2017
 
 [Sofia - Style Transfer](https://docs.google.com/presentation/d/1NDUm543zY1Mbp53mVrNuqFS_cpXEXl2Ivd_TFA6XsYU/edit#slide=id.p)
+
+Youjin Chung [Melody RNN](https://www.youjin.fyi/blog-1/2018/11/15/generative-music-melody-rnn)
