@@ -13,3 +13,5 @@ Guillermo, [Polyphonic RNN](https://docs.google.com/presentation/d/13x_YBdy-gPxE
 [Ayal SampleRNN](https://docs.google.com/presentation/d/1BElp3VMVItWTGPfGVYzFE7Q9D3usJ54d0R0tXAGSj6U/edit#slide=id.p)
 
 [MH - SketchRNN](https://ai.googleblog.com/2017/04/teaching-machines-to-draw.html)
+
+[Dongphil Onset and Frames](https://github.com/dongphilyoo/GenerativeMusic/blob/master/blog/model.md)
