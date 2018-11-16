@@ -39,7 +39,7 @@ Applies language modeling to melody generation using an LSTM.
 
 **Assigned: Jiwon**\
 **Music VAE**:\
-A hierarchical recurrent variational autoencoder for music. [Presentation](https://js6450.github.io/GenerativeMusic/weekly/music-vae/)
+A hierarchical recurrent variational autoencoder for music. 
 
 **Assigned: Joohyun**\
 _**NSynth**:_\
