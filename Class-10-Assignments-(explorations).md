@@ -5,3 +5,5 @@ Guillermo Montecinos - [Radiohead with Melody RNN](https://github.com/guillemont
 Mohammad Hafiyyandi - https://www.hafiyyandi.com/single-post/2018/12/06/Generative-Music-Performance-RNN
 
 Jiwon Shin - [Polyphony RNN](https://js6450.github.io/GenerativeMusic/weekly/w12.html)
+
+Xinyi - https://xinyimusic.wordpress.com/2018/12/06/improv-rnn-experiement/
