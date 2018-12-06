@@ -15,3 +15,5 @@ Guillermo Montecinos - [Radiohead with Melody RNN](https://github.com/guillemont
 luming hao - [genmusic10](https://luminghao.com/2018-12-06-genmusic10/)
 
 xiran - https://wp.me/p7X26o-cH
+
+Dongphil - [SampleRNN-PyTorch](https://dongphilyoo.github.io/GenerativeMusic/blog/index.html)
