@@ -16,4 +16,7 @@ xiran - https://wp.me/p7X26o-cH
 
 Dongphil - [SampleRNN-PyTorch](https://dongphilyoo.github.io/GenerativeMusic/blog/index.html)
 
+Ayal - [90's_Opening_theme](http://www.ayalrosenberg.com/2018/12/06/90s_tv_theme/)
+
+
 Youjin Chung - [intonation](https://www.youjin.fyi/blog-1/2018/12/6/generative-music-exploration)
