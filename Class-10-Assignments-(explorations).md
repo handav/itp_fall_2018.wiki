@@ -10,8 +10,6 @@ Xinyi - https://xinyimusic.wordpress.com/2018/12/06/improv-rnn-experiement/
 
 Joohyun - [ambient sound with NSynth](http://www.itp.parkjoohyun.com/nsynth/)
 
-Guillermo Montecinos - [Radiohead with Melody RNN](https://github.com/guillemontecinos/itp_fall_2018_generative_music#magenta-exploring-melodyrnn)
-
 luming hao - [genmusic10](https://luminghao.com/2018-12-06-genmusic10/)
 
 xiran - https://wp.me/p7X26o-cH
