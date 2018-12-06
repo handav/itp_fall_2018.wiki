@@ -15,3 +15,5 @@ luming hao - [genmusic10](https://luminghao.com/2018-12-06-genmusic10/)
 xiran - https://wp.me/p7X26o-cH
 
 Dongphil - [SampleRNN-PyTorch](https://dongphilyoo.github.io/GenerativeMusic/blog/index.html)
+
+Youjin Chung - [intonation](https://www.youjin.fyi/blog-1/2018/12/6/generative-music-exploration)
