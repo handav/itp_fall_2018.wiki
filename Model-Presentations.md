@@ -23,3 +23,5 @@ Dongphil [Onset and Frames](https://github.com/dongphilyoo/GenerativeMusic/blob/
 Youjin Chung [Melody RNN](https://www.youjin.fyi/blog-1/2018/11/15/generative-music-melody-rnn)
 
 Jiwon: [Music VAE](https://js6450.github.io/GenerativeMusic/weekly/music-vae/), March 2018
+
+sukanya http://picnic.playdo.io/drums-rnn/
