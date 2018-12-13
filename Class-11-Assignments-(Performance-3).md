@@ -20,3 +20,5 @@ Dongphil - [SSTV](https://dongphilyoo.github.io/GenerativeMusic/blog/final/index
 
 Youjin - [Poetry Rhythm](https://www.youjin.fyi/blog-1/2018/12/13/generative-music-ambient-poem-rhythm-game-proposal)
 
+MH - MelodyRNN and PolyphonyRNN
+
