@@ -18,3 +18,5 @@ Xiran- MelodyRNN & DrumsRNN
 
 Dongphil - [SSTV](https://dongphilyoo.github.io/GenerativeMusic/blog/final/index.html)
 
+Youjin - [Poetry Rhythm](https://www.youjin.fyi/blog-1/2018/12/13/generative-music-ambient-poem-rhythm-game-proposal)
+
