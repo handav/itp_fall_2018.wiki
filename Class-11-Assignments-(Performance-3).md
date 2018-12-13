@@ -23,3 +23,5 @@ Youjin - [Poetry Rhythm](https://www.youjin.fyi/blog-1/2018/12/13/generative-mus
 MH - MelodyRNN and PolyphonyRNN
 
 luming hao - (i just finished rendering it 5 minutes ago...)
+
+sukanya - blog posting arriving soon
