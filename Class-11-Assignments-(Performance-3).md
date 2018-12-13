@@ -5,3 +5,5 @@ Jiwon - [Text Me](https://js6450.github.io/GenerativeMusic/textme/)
 Hafi - [Latent Space Sequencer](https://www.hafiyyandi.com/single-post/2018/12/13/Generative-Music-Latent-Space-Sequencer)
 
 Joohyun - [Cosmic Forest](https://cosmicforest.parkjoohyun.com/)
+
+Xinyi - [Markov Chain] (https://xinyimusic.wordpress.com/portfolio/music-generated-with-markov-chain/)
