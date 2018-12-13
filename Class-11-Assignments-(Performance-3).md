@@ -12,3 +12,5 @@ Ayal - [Nsynth](http://www.ayalrosenberg.com/2018/12/13/nsynth-and-us/)
 
 Itay - [tell me a story about...](https://letsreadastory.herokuapp.com/)
 
+Max - [3 Trios](https://wp.nyu.edu/maxhorwich/2018/12/13/generative-music-three-trios/)
+
