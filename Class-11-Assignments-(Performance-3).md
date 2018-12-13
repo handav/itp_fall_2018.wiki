@@ -7,3 +7,5 @@ Hafi - [Latent Space Sequencer](https://www.hafiyyandi.com/single-post/2018/12/1
 Joohyun - [Cosmic Forest](https://cosmicforest.parkjoohyun.com/)
 
 Xinyi - [Markov Chain](https://xinyimusic.wordpress.com/portfolio/music-generated-with-markov-chain/)
+
+Ayal - [Nsynth](http://www.ayalrosenberg.com/2018/12/13/nsynth-and-us/)
