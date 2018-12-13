@@ -22,3 +22,5 @@ Youjin - [Poetry Rhythm](https://www.youjin.fyi/blog-1/2018/12/13/generative-mus
 
 MH - MelodyRNN and PolyphonyRNN
 
+Nicolas - [Dice Music for computantional ears](http://www.nicosanin.co/2018/12/13/dice-music/)
+
