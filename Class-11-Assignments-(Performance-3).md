@@ -25,3 +25,5 @@ MH - MelodyRNN and PolyphonyRNN
 luming hao - (i just finished rendering it 5 minutes ago...) update....possibly dangerous open at your own risk https://luminghao.com/2018-12-13-worldfiltersyn/
 
 sukanya - blog posting arriving soon
+
+Nicolas _ [Dice music for computational ears](http://www.nicosanin.co/2018/12/13/dice-music/)
