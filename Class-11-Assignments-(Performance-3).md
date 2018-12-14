@@ -22,7 +22,7 @@ Youjin - [Poetry Rhythm](https://www.youjin.fyi/blog-1/2018/12/13/generative-mus
 
 MH - MelodyRNN and PolyphonyRNN
 
-luming hao - (i just finished rendering it 5 minutes ago...) update....possibly dangerous open at your own risk https://luminghao.com/2018-12-13-worldfiltersyn/
+luming hao - (i just finished rendering it 5 minutes ago...) update....possibly dangerous open at your own risk https://luminghao.com/2018-12-13-worldfiltersyn/ update2: seems uneventful, sorry for hyping it up..
 
 sukanya - blog posting arriving soon
 
