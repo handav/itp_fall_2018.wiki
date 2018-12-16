@@ -24,6 +24,6 @@ MH - MelodyRNN and PolyphonyRNN
 
 luming hao - (i just finished rendering it 5 minutes ago...) update....possibly dangerous open at your own risk https://luminghao.com/2018-12-13-worldfiltersyn/ update2: seems uneventful, sorry for hyping it up..
 
-sukanya - blog posting arriving soon
+sukanya - merry go sound [1](http://picnic.playdo.io/modular-music-box-music-discs-something/) and [2](http://picnic.playdo.io/binaury-wip/)
 
 Nicolas _ [Dice music for computational ears](http://www.nicosanin.co/2018/12/13/dice-music/)
